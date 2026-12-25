@@ -8,8 +8,6 @@
 brew install --cask ztyqwe/tap/more-docks
 ```
 
-If Homebrew says the tap is not trusted, run `brew trust --cask ztyqwe/tap/more-docks` and try again.
-
 This installs the same notarized ZIP that the website offers.
 
 - Apple silicon only, macOS 14.4 Sonoma or later.
