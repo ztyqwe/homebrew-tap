@@ -25,8 +25,7 @@ cask "more-docks" do
   zap trash: [
         "~/Library/Application Support/app.moredocks.mac",
         "~/Library/Application Support/MoreDocks/Backups",
-        "~/Library/Application Support/MoreDocks/config.json",
-        "~/Library/Application Support/MoreDocks/config.json.previous",
+        "~/Library/Application Support/MoreDocks/config.json*",
         "~/Library/Application Support/MoreDocks/Diagnostics",
         "~/Library/Application Support/MoreDocks/trial-prompts.json",
         "~/Library/Application Support/MoreDocks/trial-usage.json",
