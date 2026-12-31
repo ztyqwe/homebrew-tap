@@ -1,6 +1,6 @@
 cask "more-docks" do
-  version "1.3.12,220"
-  sha256 "22e4b4d058c223ea333e9e464a7632036fb049e12d4b7fcac89a697fa30028e9"
+  version "1.3.13,221"
+  sha256 "49dbc67986b2e990eb5355c77687fa1bc967d19d24257acd2c474fbd6e9e4669"
 
   url "https://moredocks.kitpear.com/download/MoreDocks-#{version.csv.first}-#{version.csv.second}-arm64.zip"
   name "More Docks"
